@@ -1,0 +1,37 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and passwords
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+
+# Django generated files
+staticfiles/
+media/
+
+# Local database backup
+db.sqlite3
+db.sqlite3-journal
+
+# Testing and logs
+.pytest_cache/
+.coverage
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local SQL scratch file
+/crewconnectdb.sql
